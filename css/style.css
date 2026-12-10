@@ -508,6 +508,18 @@ h3 {
   animation-delay: 250ms;
 }
 
+.grade-competencias li:nth-child(7) {
+  animation-delay: 300ms;
+}
+
+.grade-competencias li:nth-child(8) {
+  animation-delay: 350ms;
+}
+
+.grade-competencias li:nth-child(9) {
+  animation-delay: 400ms;
+}
+
 .grade-competencias strong,
 .grade-competencias span {
   display: block;
